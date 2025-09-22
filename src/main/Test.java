@@ -9,5 +9,7 @@ public class Test {
 		service.printTeamDetails();
 		
 		System.out.println("Test github");
+		
+		service.selectOptions();
 	}
 }
